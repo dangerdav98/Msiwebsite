@@ -728,3 +728,162 @@
     padding: 72px 6vw;
   }
 }
+
+/* ── OUR WORK ── */
+.home-page #work,
+.home-page #offer {
+  padding: 90px 5vw;
+}
+.home-page #offer {
+  background: var(--stone);
+}
+.home-page .work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  margin-top: 36px;
+}
+.home-page .work-card {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+.home-page .work-shot {
+  display: block;
+  aspect-ratio: 16 / 10;
+  background: var(--ink);
+  overflow: hidden;
+}
+.home-page .work-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+.home-page .work-ph {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px;
+  color: var(--white);
+  background: linear-gradient(135deg, #1b1b2e, #2e2b22);
+}
+.home-page .work-ph span {
+  font-family: var(--serif);
+  font-size: 20px;
+}
+.home-page .work-ph small {
+  color: var(--gold-l);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 11px;
+  margin-top: 6px;
+}
+.home-page .work-body {
+  padding: 22px;
+}
+.home-page .work-body h3 {
+  font-family: var(--serif);
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+.home-page .work-body p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--slate);
+}
+.home-page .work-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.home-page .work-tags span {
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--stone);
+  color: var(--mid);
+  padding: 3px 9px;
+}
+.home-page .work-body blockquote {
+  margin-top: 12px;
+  padding-left: 12px;
+  border-left: 3px solid var(--gold);
+  font-style: italic;
+  font-size: 14px;
+}
+.home-page .work-body cite {
+  display: block;
+  font-style: normal;
+  font-size: 12px;
+  color: var(--mid);
+  margin-top: 4px;
+}
+.home-page .work-more {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--gold);
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+/* ── WHAT YOU GET ── */
+.home-page .offer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+  margin-top: 36px;
+}
+.home-page .offer-card {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--gold);
+  padding: 30px;
+}
+.home-page .offer-card h3 {
+  font-family: var(--serif);
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+.home-page .offer-card > p {
+  color: var(--mid);
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+.home-page .offer-card ul {
+  list-style: none;
+}
+.home-page .offer-card li {
+  position: relative;
+  padding: 7px 0 7px 22px;
+  font-size: 14px;
+}
+.home-page .offer-card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+}
+.home-page .offer-note {
+  margin-top: 26px;
+  color: var(--mid);
+  font-size: 14px;
+}
+@media (max-width: 860px) {
+  .home-page .work-grid,
+  .home-page .offer-grid {
+    grid-template-columns: 1fr;
+  }
+  .home-page #work,
+  .home-page #offer {
+    padding: 60px 5vw;
+  }
+}

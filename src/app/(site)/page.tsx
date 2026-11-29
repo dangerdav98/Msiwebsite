@@ -4,11 +4,13 @@ import Link from "next/link";
 import { homeContent } from "./home-content";
 import { useLang } from "./lang-context";
 import BookingWidget from "@/components/BookingWidget";
+import { work } from "@/lib/work";
 
 export default function HomePage() {
   const { lang } = useLang();
 
   const t = homeContent[lang];
+  const shown = work.filter((w) => w.show);
 
   return (
     <>
@@ -22,7 +24,7 @@ export default function HomePage() {
             <Link href="/audit" className="btn-gold">
               {t["hero-btn1"]}
             </Link>
-            <a href="#contact" className="btn-ghost">
+            <a href="#work" className="btn-ghost">
               {t["hero-btn2"]}
             </a>
           </div>
@@ -44,6 +46,81 @@ export default function HomePage() {
               <div className="stat-lbl">{t.stat4}</div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* OUR WORK */}
+      <section id="work">
+        <div className="section-inner">
+          <div className="eyebrow reveal">{t["work-eyebrow"]}</div>
+          <h2 className="reveal">{t["work-h2"]}</h2>
+          <p className="section-lead reveal">{t["work-lead"]}</p>
+          <div className="work-grid">
+            {shown.map((w) => {
+              const q = w.quote[lang];
+              return (
+                <article className="work-card reveal" key={w.name}>
+                  <a href={w.url} target="_blank" rel="noopener noreferrer" className="work-shot" aria-label={w.name}>
+                    {w.image ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={w.image} alt={w.name} />
+                    ) : (
+                      <div className="work-ph">
+                        <span>{w.name}</span>
+                        <small>{t["work-preview"]}</small>
+                      </div>
+                    )}
+                  </a>
+                  <div className="work-body">
+                    <h3>{w.name}</h3>
+                    <div className="work-tags">
+                      {w.tags[lang].map((x) => (
+                        <span key={x}>{x}</span>
+                      ))}
+                    </div>
+                    <p>{w.blurb[lang]}</p>
+                    {q && (
+                      <blockquote>
+                        “{q}”<cite>{w.quote.by}</cite>
+                      </blockquote>
+                    )}
+                    <a className="work-more" href={w.url} target="_blank" rel="noopener noreferrer">
+                      {t["work-visit"]} →
+                    </a>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* WHAT YOU GET */}
+      <section id="offer">
+        <div className="section-inner">
+          <div className="eyebrow reveal">{t["offer-eyebrow"]}</div>
+          <h2 className="reveal">{t["offer-h2"]}</h2>
+          <div className="offer-grid">
+            <div className="offer-card reveal">
+              <h3>{t["build-h"]}</h3>
+              <p>{t["build-p"]}</p>
+              <ul>
+                {t["build-l"].split("|").map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="offer-card reveal">
+              <h3>{t["grow-h"]}</h3>
+              <p>{t["grow-p"]}</p>
+              <ul>
+                {t["grow-l"].split("|").map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          <p className="offer-note reveal">{t["offer-note"]}</p>
         </div>
       </section>
 

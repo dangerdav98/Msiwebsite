@@ -19,7 +19,7 @@ export default function Nav({ lang, setLang, pathname }: NavProps) {
 
   const items = [
     { href: "/", label: lang === "en" ? "Home" : "Inicio" },
-    { href: "/problem", label: lang === "en" ? "The Problem" : "El Problema" },
+    { href: "/#work", label: lang === "en" ? "Our Work" : "Nuestro Trabajo" },
     { href: "/services", label: lang === "en" ? "Services" : "Servicios" },
     { href: "/about", label: lang === "en" ? "About" : "Acerca" },
     { href: "/how-it-works", label: lang === "en" ? "How It Works" : "Cómo Funciona" },
