@@ -11,6 +11,7 @@ export default function HomePage() {
   const { lang } = useLang();
 
   const t = homeContent[lang];
+  const bookHref = `/book?lang=${lang}`;
   const shown = work.filter((w) => w.show);
 
   return (
@@ -22,8 +23,8 @@ export default function HomePage() {
           <h1 dangerouslySetInnerHTML={{ __html: t["hero-h1"] }} />
           <p className="hero-sub">{t["hero-sub"]}</p>
           <div className="hero-actions">
-            <Link href="/audit" className="btn-gold">
-              {t["hero-btn1"]}
+            <Link href={bookHref} className="btn-gold">
+              {t["cta-btn"]}
             </Link>
             <a href="#work" className="btn-ghost">
               {t["hero-btn2"]}
@@ -40,12 +41,8 @@ export default function HomePage() {
               <div className="stat-lbl">{t.stat2}</div>
             </div>
             <div>
-              <div className="stat-num">5 min</div>
-              <div className="stat-lbl">{t.stat3}</div>
-            </div>
-            <div>
               <div className="stat-num">30 min</div>
-              <div className="stat-lbl">{t.stat4}</div>
+              <div className="stat-lbl">{t.stat3}</div>
             </div>
           </div>
         </div>
@@ -161,26 +158,9 @@ export default function HomePage() {
       <section id="bilingual">
         <h2>{t["bil-h2"]}</h2>
         <p>{t["bil-p"]}</p>
-        <Link href="/audit" className="btn-bilingual">
-          {t["bil-btn"]}
+        <Link href={bookHref} className="btn-bilingual">
+          {t["cta-btn"]}
         </Link>
-      </section>
-
-      {/* AUDIT CTA */}
-      <section id="audit-cta">
-        <div className="audit-cta-inner">
-          <div className="eyebrow reveal">{t["acta-eyebrow"]}</div>
-          <h2 className="reveal">{t["acta-h2"]}</h2>
-          <p className="reveal">{t["acta-p"]}</p>
-          <div className="audit-cta-btns reveal">
-            <Link href="/audit" className="btn-dark">
-              {t["acta-btn1"]}
-            </Link>
-            <Link href="/audit?lang=es" className="btn-outline">
-              {t["acta-btn2"]}
-            </Link>
-          </div>
-        </div>
       </section>
 
       {/* CONTACT */}

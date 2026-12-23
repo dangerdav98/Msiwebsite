@@ -331,8 +331,8 @@ export default function PricingPage() {
                 <Link href={checkoutHref} className="btn-calc-gold">
                   {t.calcCtaBtn}
                 </Link>
-                <Link href="/audit" className="btn-calc-ghost">
-                  {t.calcAuditBtn}
+                <Link href={`/book?lang=${lang}`} className="btn-calc-ghost">
+                  {t.calcCallBtn}
                 </Link>
               </div>
             </div>
@@ -372,8 +372,8 @@ export default function PricingPage() {
           <h2>{t.fctaH}</h2>
           <p>{t.fctaP}</p>
           <div className="final-cta-btns">
-            <Link href="/audit" className="btn-final-dark">
-              {t.fctaAudit}
+            <Link href={`/book?lang=${lang}`} className="btn-final-dark">
+              {t.fctaBook}
             </Link>
             {!showEmailForm && (
               <button className="btn-final-ghost" onClick={() => setShowEmailForm(true)}>

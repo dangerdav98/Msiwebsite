@@ -34,13 +34,6 @@ export default function HowItWorksPage() {
               <p>{t.pr3p}</p>
             </div>
           </div>
-          <div className="process-step reveal">
-            <div className="step-num">4</div>
-            <div className="step-content">
-              <h3>{t.pr4h}</h3>
-              <p>{t.pr4p}</p>
-            </div>
-          </div>
         </div>
       </div>
     </section>

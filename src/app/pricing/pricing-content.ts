@@ -51,12 +51,12 @@ export interface PricingContent {
   resMoCountLbl: string;
   timelineLbl: string;
   calcCtaBtn: string;
-  calcAuditBtn: string;
+  calcCallBtn: string;
   includedLabel: string;
   faqLabel: string;
   fctaH: string;
   fctaP: string;
-  fctaAudit: string;
+  fctaBook: string;
   fctaEmail: string;
   fctaFormFirstName: string;
   fctaFormLastName: string;
@@ -114,12 +114,12 @@ export const pricingContent: Record<Lang, PricingContent> = {
     resMoCountLbl: "Months to Complete",
     timelineLbl: "Payment Timeline",
     calcCtaBtn: "Start With This Plan →",
-    calcAuditBtn: "Take Free Audit First",
+    calcCallBtn: "Book a Free Call First",
     includedLabel: "What's Included in Both Plans",
     faqLabel: "Common Questions",
     fctaH: "Not sure which plan is right?",
-    fctaP: "Start with the free growth audit. We'll show you exactly where your business has untapped revenue — then you decide if and how you want to work together.",
-    fctaAudit: "Take the Free Audit →",
+    fctaP: "Start with a free 30-minute strategy call. We'll talk about where your business has untapped revenue — then you decide if and how you want to work together.",
+    fctaBook: "I want more customers",
     fctaEmail: "Email David Directly",
     fctaFormFirstName: "First name",
     fctaFormLastName: "Last name",
@@ -207,12 +207,12 @@ export const pricingContent: Record<Lang, PricingContent> = {
     resMoCountLbl: "Meses para Completar",
     timelineLbl: "Línea de Tiempo de Pagos",
     calcCtaBtn: "Comenzar Con Este Plan →",
-    calcAuditBtn: "Primero Tome la Auditoría Gratuita",
+    calcCallBtn: "Primero Reserve una Llamada Gratis",
     includedLabel: "Qué Incluye Cada Plan",
     faqLabel: "Preguntas Frecuentes",
     fctaH: "¿No sabe cuál plan es el correcto?",
-    fctaP: "Comience con la auditoría de crecimiento gratuita. Le mostraremos exactamente dónde tiene ingresos sin capturar — luego usted decide si y cómo quiere trabajar juntos.",
-    fctaAudit: "Tome la Auditoría Gratuita →",
+    fctaP: "Comience con una llamada estratégica gratuita de 30 minutos. Hablaremos de dónde tiene ingresos sin capturar — luego usted decide si y cómo quiere trabajar juntos.",
+    fctaBook: "Quiero más clientes",
     fctaEmail: "Envíele un Correo a David",
     fctaFormFirstName: "Nombre",
     fctaFormLastName: "Apellido",

@@ -541,64 +541,6 @@
   line-height: 1.65;
 }
 
-/* ── AUDIT CTA ── */
-.home-page #audit-cta {
-  background: var(--stone);
-  padding: 80px 5vw;
-  text-align: center;
-}
-.home-page .audit-cta-inner {
-  max-width: 640px;
-  margin: 0 auto;
-}
-.home-page #audit-cta h2 {
-  margin-bottom: 14px;
-}
-.home-page #audit-cta p {
-  color: var(--mid);
-  font-size: 17px;
-  line-height: 1.75;
-  margin-bottom: 36px;
-}
-.home-page .audit-cta-btns {
-  display: flex;
-  gap: 14px;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-.home-page .btn-dark {
-  display: inline-block;
-  padding: 16px 36px;
-  background: var(--ink);
-  color: var(--white);
-  border-radius: 2px;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  letter-spacing: 0.5px;
-  transition: opacity 0.2s;
-  font-family: var(--sans);
-}
-.home-page .btn-dark:hover {
-  opacity: 0.85;
-}
-.home-page .btn-outline {
-  display: inline-block;
-  padding: 16px 36px;
-  border: 2px solid var(--ink);
-  color: var(--ink);
-  border-radius: 2px;
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.2s;
-  font-family: var(--sans);
-}
-.home-page .btn-outline:hover {
-  background: var(--ink);
-  color: var(--white);
-}
-
 /* ── CONTACT ── */
 .home-page #contact {
   background: var(--ink);
