@@ -64,7 +64,7 @@ export async function POST(req: NextRequest) {
     console.error("Booking insert failed", insertError);
     // The slot couldn't be confirmed, but make sure the request isn't lost.
     await sendNotification(
-      `[BOOKING FAILED] Strategy call request — ${name}`,
+      `[BOOKING FAILED] Website call request — ${name}`,
       `
         ${NOT_SAVED_BANNER}
         <p>This person tried to book a call but the booking was <b>not confirmed</b>. They saw an error. Please contact them.</p>
@@ -82,9 +82,9 @@ export async function POST(req: NextRequest) {
   const timeLabel = formatTimeLabel(time);
 
   await sendNotification(
-    `New Strategy Call Booked — ${name}`,
+    `New Website Call Booked — ${name}`,
     `
-      <h2>New 30-Min Strategy Call Booked</h2>
+      <h2>New 30-Min Website Call Booked</h2>
       <p><b>Name:</b> ${name}</p>
       <p><b>Business:</b> ${businessName || "—"}</p>
       <p><b>Phone:</b> ${phone}</p>
@@ -96,13 +96,13 @@ export async function POST(req: NextRequest) {
   );
 
   const customerSubject =
-    lang === "es" ? `Confirmación: Su llamada estratégica — ${dateLabel}` : `Confirmed: Your Strategy Call — ${dateLabel}`;
+    lang === "es" ? `Confirmación: Su llamada sobre su sitio web — ${dateLabel}` : `Confirmed: Your Website Call — ${dateLabel}`;
   const customerHtml =
     lang === "es"
       ? `
         <h2>¡Su llamada está confirmada!</h2>
         <p>Hola ${firstName},</p>
-        <p>Su llamada estratégica gratuita de 30 minutos con Surface Growth Advisor está confirmada para:</p>
+        <p>Su llamada gratuita de 30 minutos sobre su sitio web con Surface Growth Advisor está confirmada para:</p>
         <p style="font-size:18px;font-weight:bold;">${dateLabel} a las ${timeLabel} (Hora de Montaña)</p>
         <p>Le llamaremos al número que proporcionó: ${phone}.</p>
         <p>Si necesita reprogramar o cancelar, simplemente responda a este correo.</p>
@@ -111,7 +111,7 @@ export async function POST(req: NextRequest) {
       : `
         <h2>Your call is confirmed!</h2>
         <p>Hi ${firstName},</p>
-        <p>Your free 30-minute strategy call with Surface Growth Advisor is confirmed for:</p>
+        <p>Your free 30-minute website call with Surface Growth Advisor is confirmed for:</p>
         <p style="font-size:18px;font-weight:bold;">${dateLabel} at ${timeLabel} (Mountain Time)</p>
         <p>We'll call you at the number you provided: ${phone}.</p>
         <p>Need to reschedule or cancel? Just reply to this email.</p>

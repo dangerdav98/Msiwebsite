@@ -20,11 +20,11 @@ function BookPageContent() {
   const [firstName, lastName] = splitName(params.get("name") || "");
 
   const heading =
-    lang === "es" ? "Reserve Su Llamada Estratégica Gratuita de 30 Minutos" : "Book Your Free 30-Min Strategy Call";
+    lang === "es" ? "Reserve una Llamada Gratis Sobre Su Sitio Web" : "Book a Free Call About Your Website";
   const sub =
     lang === "es"
-      ? "Elija una fecha y hora que le funcione. Le enviaremos la confirmación por correo."
-      : "Pick a date and time that works for you. We'll send confirmation to your email.";
+      ? "30 minutos, sin compromiso. Elija una fecha y hora que le funcione. Le enviaremos la confirmación por correo."
+      : "30 minutes, no obligation. Pick a date and time that works for you. We'll send confirmation to your email.";
 
   return (
     <main>

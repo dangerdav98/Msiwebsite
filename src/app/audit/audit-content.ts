@@ -68,7 +68,7 @@ export const audit: Record<Lang, AuditContent> = {
       g === 0
         ? "Your operation looks strong. Let's talk about where to go next."
         : `${g} gap${g !== 1 ? "s" : ""} means real revenue sitting uncaptured every month. Let's fix that — starting this month.`,
-    ctaBtn: "Book Your Free 30-Min Strategy Call",
+    ctaBtn: "Book a Free Website Call",
     ctaRestart: "↺ Start Over",
     aboutName: "David",
     aboutDesc:
@@ -158,7 +158,7 @@ export const audit: Record<Lang, AuditContent> = {
       g === 0
         ? "Su operación se ve sólida. Hablemos sobre cómo seguir creciendo."
         : `${g} ${g === 1 ? "brecha" : "brechas"} significa ingresos reales sin capturar cada mes. Arreglemos eso — comenzando este mes.`,
-    ctaBtn: "Reserve Su Llamada Estratégica Gratuita",
+    ctaBtn: "Reserve una Llamada Gratis Sobre Su Sitio Web",
     ctaRestart: "↺ Comenzar de Nuevo",
     aboutName: "David",
     aboutDesc:
