@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { homeContent } from "./home-content";
 import { useLang } from "./lang-context";
+import ContactButtons from "@/components/ContactButtons";
 import BookingWidget from "@/components/BookingWidget";
 import { work } from "@/lib/work";
 
@@ -27,6 +28,7 @@ export default function HomePage() {
             <a href="#work" className="btn-ghost">
               {t["hero-btn2"]}
             </a>
+            <ContactButtons lang={lang} onDark />
           </div>
           <div className="hero-stats">
             <div>

@@ -8,6 +8,11 @@ export async function GET() {
     return NextResponse.json({ days: [] });
   }
 
+  if (!process.env.SUPABASE_SERVICE_ROLE_KEY) {
+    console.error("Availability unavailable: SUPABASE_SERVICE_ROLE_KEY is not set on this server");
+    return NextResponse.json({ error: "Could not load availability" }, { status: 500 });
+  }
+
   const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("bookings")

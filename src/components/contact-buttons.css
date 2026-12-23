@@ -1,0 +1,37 @@
+.contact-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: 100%;
+  max-width: 420px;
+}
+.contact-buttons .contact-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 3px;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  color: var(--ink);
+}
+.contact-buttons .contact-btn.primary {
+  background: var(--ink);
+  color: var(--white);
+}
+.contact-buttons .contact-btn:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.contact-buttons.on-dark .contact-btn {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.contact-buttons.on-dark .contact-btn.primary {
+  background: transparent;
+}
