@@ -160,6 +160,18 @@
   font-style: normal;
   color: var(--gold);
 }
+/* Main title on inner pages: h1 for search engines, sized like a section heading */
+.home-page h1.page-title {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: normal;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+.home-page #about h1.page-title {
+  color: var(--white);
+}
 .home-page .hero-sub {
   color: rgba(255, 255, 255, 0.5);
   font-size: clamp(16px, 2vw, 20px);
@@ -828,4 +840,9 @@
   .home-page #offer {
     padding: 60px 5vw;
   }
+}
+
+/* Inner pages: keep the first line clear of the fixed menu */
+.home-page > nav + section:not(#hero) {
+  padding-top: 120px;
 }

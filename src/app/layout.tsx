@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+import { SITE_URL } from "@/lib/seo";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
@@ -18,9 +19,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Surface Growth Advisor — Business Consulting for Fabricators & Surface Shops",
+  metadataBase: new URL(SITE_URL),
+  title: "Surface Growth Advisor | Website Design in Salt Lake County, UT",
   description:
-    "Strategic business consulting and digital marketing for fabricators, countertop shops, and surface retailers. 10 years in the trade. Based in Utah, serving nationwide.",
+    "Websites and local SEO for countertop, flooring and remodeling shops in Salt Lake County, Utah. In English and Spanish.",
 };
 
 export default function RootLayout({

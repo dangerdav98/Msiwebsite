@@ -11,29 +11,17 @@ export default function HowItWorksPage() {
     <section id="process">
       <div className="process-inner">
         <div className="eyebrow reveal">{t["proc-eyebrow"]}</div>
-        <h2 className="reveal">{t["proc-h2"]}</h2>
+        <h1 className="page-title reveal">{t["proc-h2"]}</h1>
         <div className="process-steps">
-          <div className="process-step reveal">
-            <div className="step-num">1</div>
-            <div className="step-content">
-              <h3>{t.pr1h}</h3>
-              <p>{t.pr1p}</p>
+          {[1, 2, 3, 4].map((n) => (
+            <div className="process-step reveal" key={n}>
+              <div className="step-num">{n}</div>
+              <div className="step-content">
+                <h3>{t[`pr${n}h`]}</h3>
+                <p>{t[`pr${n}p`]}</p>
+              </div>
             </div>
-          </div>
-          <div className="process-step reveal">
-            <div className="step-num">2</div>
-            <div className="step-content">
-              <h3>{t.pr2h}</h3>
-              <p>{t.pr2p}</p>
-            </div>
-          </div>
-          <div className="process-step reveal">
-            <div className="step-num">3</div>
-            <div className="step-content">
-              <h3>{t.pr3h}</h3>
-              <p>{t.pr3p}</p>
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>

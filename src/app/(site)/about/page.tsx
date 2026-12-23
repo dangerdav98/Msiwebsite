@@ -12,7 +12,7 @@ export default function AboutPage() {
       <div className="about-inner">
         <div>
           <div className="eyebrow reveal">{t["about-eyebrow"]}</div>
-          <h2 className="reveal">{t["about-h2"]}</h2>
+          <h1 className="page-title reveal">{t["about-h2"]}</h1>
           <p className="section-lead reveal">{t["about-lead"]}</p>
           <ul className="cred-list reveal">
             <li>{t.c1}</li>

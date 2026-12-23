@@ -34,7 +34,7 @@ export default function SiteChrome({ children }: { children: React.ReactNode }) 
   }, [pathname]);
 
   return (
-    <div className="home-page" ref={rootRef}>
+    <div className="home-page" lang={lang} ref={rootRef}>
       <Nav lang={lang} setLang={setLang} pathname={pathname} />
       {children}
       <Footer lang={lang} />
