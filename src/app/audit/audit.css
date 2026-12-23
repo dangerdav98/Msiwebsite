@@ -572,22 +572,6 @@
 .audit-page .btn-cta-gold:hover {
   background: var(--gold-l);
 }
-.audit-page .btn-pricing-link {
-  display: block;
-  margin-top: 12px;
-  padding: 13px;
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 3px;
-  color: rgba(255, 255, 255, 0.5);
-  font-size: 13px;
-  text-decoration: none;
-  text-align: center;
-  transition: border-color 0.2s;
-}
-.audit-page .btn-pricing-link:hover {
-  border-color: rgba(255, 255, 255, 0.4);
-}
 .audit-page .btn-restart-ghost {
   display: block;
   width: 100%;

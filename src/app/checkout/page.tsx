@@ -49,8 +49,8 @@ function CheckoutContent() {
           btn: "Continuar al Pago →",
           sending: "Redirigiendo...",
           note: "Será redirigido a la página de pago segura de Stripe.",
-          missing: "Falta información del plan. Vuelva a la página de precios y use la calculadora.",
-          backLink: "← Volver a Precios",
+          missing: "Falta información del plan. Reserve una llamada gratis y le ayudamos.",
+          backLink: "Reservar una Llamada Gratis",
         }
       : {
           heading: "Complete Your Enrollment",
@@ -67,8 +67,8 @@ function CheckoutContent() {
           btn: "Continue to Payment →",
           sending: "Redirecting...",
           note: "You'll be redirected to Stripe's secure payment page.",
-          missing: "Missing plan details. Please go back to the pricing page and use the calculator.",
-          backLink: "← Back to Pricing",
+          missing: "Missing plan details. Book a free call and we'll help you.",
+          backLink: "Book a Free Call",
         };
 
   async function submit() {
@@ -115,7 +115,7 @@ function CheckoutContent() {
       <main>
         <p className="checkout-error">{t.missing}</p>
         <p style={{ textAlign: "center", marginTop: 16 }}>
-          <Link href="/pricing">{t.backLink}</Link>
+          <Link href={`/book?lang=${lang}`}>{t.backLink}</Link>
         </p>
       </main>
     );

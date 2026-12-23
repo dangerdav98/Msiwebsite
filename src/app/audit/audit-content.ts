@@ -40,7 +40,6 @@ export interface AuditContent {
   aboutDesc: string;
   stickyText: string;
   stickyLink: string;
-  pricingLinkText: string;
   sections: Section[];
 }
 
@@ -76,7 +75,6 @@ export const audit: Record<Lang, AuditContent> = {
       "10 years in building products distribution. Google & Meta Ads certified. I help fabricators and surface shops grow the business behind the craft.",
     stickyText: "Ready to close your gaps?",
     stickyLink: "Book Free Call →",
-    pricingLinkText: "View Pricing & Payment Plans",
     sections: [
       {
         id: "product",
@@ -167,7 +165,6 @@ export const audit: Record<Lang, AuditContent> = {
       "10 años en distribución de productos de construcción. Certificado en Google y Meta Ads. Ayudo a fabricadores y talleres a hacer crecer el negocio detrás del trabajo.",
     stickyText: "¿Listo para cerrar sus brechas?",
     stickyLink: "Reserve Su Llamada →",
-    pricingLinkText: "Ver Precios y Planes de Pago",
     sections: [
       {
         id: "product",

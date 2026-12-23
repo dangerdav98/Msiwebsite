@@ -308,9 +308,6 @@ export default function AuditPage() {
             <Link href={bookHref} className="btn-cta-gold">
               {c.ctaBtn}
             </Link>
-            <Link href="/pricing" className="btn-pricing-link">
-              {c.pricingLinkText}
-            </Link>
             <button className="btn-restart-ghost" onClick={restartAudit}>
               {c.ctaRestart}
             </button>

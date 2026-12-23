@@ -11,10 +11,10 @@ export default function CheckoutCancelPage() {
       </div>
       <main style={{ textAlign: "center" }}>
         <h1>Checkout Canceled</h1>
-        <p className="checkout-sub">No charge was made. You can head back to pricing and try again whenever you're ready.</p>
+        <p className="checkout-sub">No charge was made. Have questions? Book a free call and we'll talk it through.</p>
         <p style={{ marginTop: 24 }}>
-          <Link href="/pricing" style={{ color: "var(--gold)", fontWeight: 700 }}>
-            ← Back to Pricing
+          <Link href="/book" style={{ color: "var(--gold)", fontWeight: 700 }}>
+            Book a Free Call
           </Link>
         </p>
       </main>
